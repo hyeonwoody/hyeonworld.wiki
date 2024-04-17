@@ -22,11 +22,3 @@
 | Result    | 놀이의 결과를 공개하는 단계.                      |               |
 | Ranking    | 참가자의 현재 순위를 보여주는 단계.                  |               |
 | Done | 사회자 메뉴. 게임을 종료하며, 모든 참가자를 홈화면으로 이동 제어.                   |               |
-
-## 순서 다이어그램
-![QQQ](https://github.com/hyeonwoody/hyeonworld/assets/75844701/f939341e-4d35-4acd-b456-cb27de5a6222)
-
-
-
-
-![Pasted image 20240414162100](https://github.com/hyeonwoody/hyeonworld/assets/75844701/7369a7bf-401e-441d-8e41-b6d4ef4c2525)
