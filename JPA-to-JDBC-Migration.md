@@ -15,3 +15,6 @@
 ![20240418_010417](https://github.com/hyeonwoody/hyeonworld/assets/75844701/e1981707-065a-4bf6-a0ab-88cc34d7a8cd)
 ![20240418_010424](https://github.com/hyeonwoody/hyeonworld/assets/75844701/27a29c13-7608-4c67-977b-b27e99c04521)
 ![20240420_152047](https://github.com/hyeonwoody/hyeonworld/assets/75844701/da91452f-f91d-4c94-8601-cb92b25ad5fe)
+
+## 관련 커밋
+> [🚨BREAKINGCHANGE: Refactor Repository using JDBC Template](https://github.com/hyeonwoody/hyeonworld/commit/fa2e17c90dd4839068af2638e57be512ba6b3286)
