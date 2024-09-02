@@ -69,18 +69,18 @@ erDiagram
 `user`: 사용자 정보  
 `party`: 게임 파티 정보  
 `party_dashboard`: 현재 파티 상태   
-`game`: 게임 정보  
 `round`: 게임 라운드 정보  
+`game`: 게임 정보  
 `submission`: 사용자 제출 정보  
 `score`: 사용자 점수  
 `score_history`: 라운드별 점수 기록 
 # 주요 관계
+## user
+- user와 submission: 1:N 관계 ("submits")
+
 ## party
 - party와 party_dashboard: 1:1 관계 ("contains")
 - party와 round: 1:N 관계 ("includes")
-
-## user
-- user와 submission: 1:N 관계 ("submits")
 
 ## round
 - round와 submission: 1:N 관계 ("is associated with")
