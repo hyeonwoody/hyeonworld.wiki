@@ -15,7 +15,5 @@
 개발
 ---
 [JPA에서 JDBC 마이그레이션](https://github.com/hyeonwoody/hyeonworld/wiki/JPA-to-JDBC-Migration)  
-
 [패키지 구조 개선](https://github.com/hyeonwoody/hyeonworld/wiki/Improving-Package-Structure)
-
 [MSA로 전환](https://github.com/hyeonwoody/hyeonworld/wiki/Migration-To-MSA)
